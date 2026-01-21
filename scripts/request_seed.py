@@ -1,10 +1,10 @@
 import requests
 import json
 
-STUDENT_ID = "23A91A0556"
+STUDENT_ID = "23A91A0594"
 
 
-REPO_URL = "https://github.com/Sravanipunnam/microservice"
+REPO_URL = "https://github.com/SaiSaraswathi06/microservice-23A91A0594"
 
 API_URL = "https://eajeyq4r3zljoq4rpovy2nthda0vtjqf.lambda-url.ap-south-1.on.aws"
 
